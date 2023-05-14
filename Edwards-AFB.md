@@ -13,8 +13,8 @@ The tile set also contains northern LA.
 
 - - -
 ### File Sizes:
-- Compressed Size: 983mb
-- Uncompressed Size: 1.31gb
+- Compressed Size: 1.04gb
+- Uncompressed Size: 1.41gb
 
 ### Installation: 
 - Open the zip.

@@ -40,7 +40,7 @@ The tile set also contains northern LA.
 Lat: 35
 Long: -118
 ```
-#### Range
+#### Range:
 ```
 Lat: N36-N34
 Long: W119-W117

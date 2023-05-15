@@ -3,6 +3,8 @@ This is the 4th tutorial in the series and meant for both US and non-US datasets
 Once again to create this I will be following my process that I followed for developing the Vandenberg Spaceforce Base, tile n35w121.
 
 Requirements:
+- Gimp or Photoshop
+    - [GIMP Download](https://www.gimp.org/downloads/)
 - Blender
     - [Blender on Steam](https://store.steampowered.com/app/365670/Blender/)
 - [BlenderGIS](https://github.com/domlysz/BlenderGIS/releases/tag/228)

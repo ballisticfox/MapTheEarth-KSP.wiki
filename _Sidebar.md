@@ -8,3 +8,4 @@
 - [Meshing your Heightmap](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Meshing-your-heightmap)
 - [Scaling your Heightmap Mesh](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Scaling-your-Heightmap-Mesh)
 - [Creating a Color Map](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Creating-a-Color-Map)
+- [Prepping for KSP](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Prepping-for-KSP)

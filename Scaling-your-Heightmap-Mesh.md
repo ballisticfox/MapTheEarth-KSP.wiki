@@ -5,7 +5,6 @@ Once again to create this I will be following my process that I followed for dev
 Requirements:
 - Blender
     - [Blender on Steam](https://store.steampowered.com/app/365670/Blender/)
-- [KSP .Mu Import/Exporter](https://forum.kerbalspaceprogram.com/index.php?/topic/40056-12-17-blender-283-mu-importexport-addon/)
 
 ---
 ### Setting your mesh to the proper scale.

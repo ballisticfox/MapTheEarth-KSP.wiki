@@ -9,7 +9,7 @@ Requirements:
 
 ---
 
-### Creating a Heightmap Model
+### Creating a Heightmap
 The first thing you're going to need to do is make an account with [TNM](https://apps.nationalmap.gov/downloader/).
 After doing this select the area that you wish to download, for the dataset we're using select 3DEP Elevation Products and select the 1/3 arc-second DEM, hit search products and it'll give you the one you need. Download the tiff and copy it to your workspace.
 

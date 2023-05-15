@@ -41,4 +41,4 @@ Looking at google maps, find a landmark at the edge of the the tile and then fin
 Crop to your guides and congrats you now have a color map! Export it as a .tif and move onto the next tutorial.
 ![image](https://github.com/ballisticfox/MapTheEarth-KSP/assets/77298148/2baa2103-a9ab-4612-8598-1e8569fced71)
 
-Continue to: 
+Continue to: [Prepping for KSP](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Prepping-for-KSP)

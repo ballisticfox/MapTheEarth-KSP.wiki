@@ -2,3 +2,6 @@
 - [[Home]]
 - Tiles
   - [[Edwards AFB]]
+
+## Info for Developers
+- [Creating a usable heightmap | 3DEP Datasat (US)](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Creating-a-usable-heightmap-%7C-3DEP-Datasat-(US))

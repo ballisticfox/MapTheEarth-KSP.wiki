@@ -6,8 +6,6 @@ Requirements:
 
 - Blender
     - [Blender on Steam](https://store.steampowered.com/app/365670/Blender/)
-- [BlenderGIS](https://github.com/domlysz/BlenderGIS/releases/tag/228)
-- [KSP .Mu Import/Exporter](https://forum.kerbalspaceprogram.com/index.php?/topic/40056-12-17-blender-283-mu-importexport-addon/)
 
 ---
 

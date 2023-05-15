@@ -51,6 +51,8 @@ If your mesh has water it's best to remove those vertices
 
 Shade Smooth your mesh.
 
+Going around the edges of your mesh you’ll notice large walls and overhangs, it’s best to go into edit mode and remove these.
+
 Add an empty, name it the coordinates of your mesh, parent the plane to the empty and name the plane the coordinates followed by -terrain.
 
 <img src="https://github.com/ballisticfox/MapTheEarth-KSP/assets/77298148/b36e7d6a-feac-42aa-b109-89fa24434a0e" width="256">

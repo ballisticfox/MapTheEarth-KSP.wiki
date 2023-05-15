@@ -10,7 +10,7 @@ Requirements:
 ### Setting your mesh to the proper scale.
 
 The key thing to remember here is that KSRSS is 1/4th RSS scale, this makes math a little bit trickier but of course there's a website to do it for us!
-We'll be using the [Great Circle Calculator.](http://edwilliams.org/gccalc.htm) by Ed Williams as it has the capability of measuring planets other than Earth.
+We'll be using the [Great Circle Calculator](http://edwilliams.org/gccalc.htm) by Ed Williams as it has the capability of measuring planets other than Earth.
 Once on the page set the units to km and the Earth model to user defined. Scroll down to the bottom of the website to where it says ``Spheroid``, for radius enter 1592.750km and for the inverse flattening enter 1E1000.
 
 We need 3 values, a height, a width and a length.

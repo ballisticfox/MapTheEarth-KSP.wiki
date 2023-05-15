@@ -1,4 +1,5 @@
-This is the 2nd tutorial in the series and meant for both US and non-US datasets
+This is the 2nd tutorial in the series and meant for both US and non-US datasets.
+
 Once again to create this I will be following my process that I followed for developing the Vandenberg Spaceforce Base, tile n35w121.
 
 Requirements:

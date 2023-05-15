@@ -35,4 +35,4 @@ This gives me a final length of 13899.36583m
 Apply these values to your mesh in blender, adjusting the view clipping if needed and you should get something that looks like this!
 ![image](https://github.com/ballisticfox/MapTheEarth-KSP/assets/77298148/0766e004-d83e-43bd-8f7d-1622a6dd91df)
 
-Continue to: 
+Continue to: [Creating a Color Map](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Creating-a-Color-Map)

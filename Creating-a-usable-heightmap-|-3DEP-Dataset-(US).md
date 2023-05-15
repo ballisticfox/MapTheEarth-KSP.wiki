@@ -11,13 +11,13 @@ Requirements:
 
 ### Creating a Heightmap
 The first thing you're going to need to do is make an account with [TNM](https://apps.nationalmap.gov/downloader/).
-After doing this select the area that you wish to download, for the dataset we're using select 3DEP Elevation Products and select the 1/3 arc-second DEM, hit search products and it'll give you the one you need. Download the tiff and copy it to your workspace.
+After doing this, select the area that you wish to download. For the dataset we're using select 3DEP Elevation Products and select the 1/3 arc-second DEM, hit search products and it'll give you the one you need. Download the tiff and copy it to your workspace.
 
 Opening the tiff at this point will yield an image with a variety of layers, coastlines may have some detail but a vast majority will be pure white.
-This is because the tiffs are stored with the max value being the real world height in meters, gimp which likes to use a scale of 0-1 really doesn't like this and will display it as pure white.
+This is because the tiffs are stored with the max value being the real world height in meters, gimp likes to use a scale of 0-1 and really doesn't like values over that, so it will display most of the image as pure white.
 ![image](https://github.com/ballisticfox/MapTheEarth-KSP/assets/77298148/af517c1e-4ddd-40f7-9199-8ddbef0f2aff)
 
-To fix the issue we'll need to normalize the values using imagemagick, luckily you can pretty do this without really thinking.
+To fix the issue we'll need to normalize the values using imagemagick, luckily you can do this pretty easily without really thinking.
 The first command we're going to use is a info command to get the min and max values of the image. To open a command prompt window in your workspace click on the filepath bar and type 'cmd'.
 
 

@@ -38,7 +38,7 @@ Next, let's normalize it
 
 ``magick -quiet *FILENAME*[0] -define quantum:format=floating-point -evaluate divide *MAXHEIGHT* -clamp *NEW FILENAME*``
 
-Once again to break it down, call magic, suppress errors, select file, layer 0, define as floating point, perform math operation: divide by MAXHEIGHT, clamp the minimum value to 0, new filename
+Once again to break it down, call magic, suppress errors, select file, layer 0, define as floating point, perform math operation: divide by MAXHEIGHT, clamp the minimum value to 0, new filename being the output file.
 
 In my case I will use:
 

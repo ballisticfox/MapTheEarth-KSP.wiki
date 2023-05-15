@@ -34,4 +34,4 @@ Next add a decimate modifier, I am using a ratio of 0.02 which knocks the vert c
 
 At this time I would save your blend file and that's the end of this tutorial, just some math, color mapping and combining it all together to go!
 
-Continue to: 
+Continue to: [Scaling Your Heightmap Mesh](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Scaling-your-Heightmap-Mesh)

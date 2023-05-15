@@ -47,4 +47,4 @@ In my case I will use:
 ![image](https://github.com/ballisticfox/MapTheEarth-KSP/assets/77298148/a6641f2f-ef32-468f-ba37-c17f767b99c1)
 Now that looks a lot more like a heightmap!
 
-Continue on to: 
+Continue on to: [Meshing your heightmap](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Meshing-your-heightmap)

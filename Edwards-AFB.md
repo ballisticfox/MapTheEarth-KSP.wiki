@@ -26,8 +26,8 @@ The tile set also contains northern LA.
 - Drag KSRSS onto the previously installed KSRSS and allow them to merge, it should not ask to overwrite.
 
 ### Uninstallation
-- Open ``KSRSS/Terrain``.
-- To uninstall the mod completely delete both ``Tiles`` and ``Sites``.
+- Open ``KSRSS/Terrain/Tiles/Earth``.
+- To uninstall the tileset completely delete, ``n36w119``, ``n36w119``, ``n35w118``, ``n35w118``.
 - If you would like to remove a specific tile from the set.
   - Open ``Tiles/Earth``.
   - Delete the folder of the tile you would like to remove.

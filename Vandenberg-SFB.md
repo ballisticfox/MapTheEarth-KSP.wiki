@@ -13,8 +13,8 @@ The Vandenberg SFB tile set includes 4 different lat/long tiles and 1 air base w
 
 - - -
 ### File Sizes:
-- Compressed Size: TBA
-- Uncompressed Size: 1.33gb
+- Compressed Size: 900mb
+- Uncompressed Size: 1.46gb
 
 ### Installation: 
 - Open the zip.
@@ -54,5 +54,5 @@ Length (N-S): 55.7km~
 ### Known Issues:
 - Seams between tiles.
 - Areas can look "squiggly."
-- Seam between Vandenberg
+- Seam between Vandenberg.
 - Tiles are misaligned slightly.

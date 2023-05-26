@@ -1,7 +1,7 @@
 
 
 
-## Download: [Vandenberg SFB v0.2](https://github.com/ballisticfox/MapTheEarth-KSP/releases/tag/v0.2-VSFB)
+## Download: [Vandenberg SFB v1.0](https://github.com/ballisticfox/MapTheEarth-KSP/releases/tag/v1.0-VSFB)
 
 The Vandenberg SFB tile set includes 4 different lat/long tiles and 1 air base with several launch complexes.
 

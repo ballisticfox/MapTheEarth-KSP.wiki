@@ -3,7 +3,7 @@
 - Tiles
   - [[Edwards AFB]]
   - [[Vandenberg SFB]]
-  - [[Vandenberg SFB | RSS]]
+  - [Vandenberg SFB | RSS](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Vandenberg-SFB-%7C-RSS)
 
 ## Info for Developers
 - [Creating a usable heightmap | 3DEP Dataset (US)](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Creating-a-usable-heightmap-%7C-3DEP-Dataset-(US))

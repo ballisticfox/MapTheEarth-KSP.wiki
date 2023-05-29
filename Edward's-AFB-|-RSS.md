@@ -1,6 +1,6 @@
 
 # Attention this version is for RSS.
-### Download: [Edward's AFB v2.0.0](https://github.com/ballisticfox/MapTheEarth-KSP/releases/tag/v2.0.1-EAFB)
+### Download: [Edward's AFB v2.0.1](https://github.com/ballisticfox/MapTheEarth-KSP/releases/tag/v2.0.1-EAFB)
 
 The Edwards AFB tile set includes 4 different lat/long tiles and 2 airbases, Mojave Air and Space Port and Edwards Air Force Base.
 

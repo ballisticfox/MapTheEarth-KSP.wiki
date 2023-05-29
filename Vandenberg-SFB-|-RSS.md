@@ -1,8 +1,7 @@
 
 
 # Attention this version is for RSS.
-
-### Download: [Edward's AFB v2.0.0](https://github.com/ballisticfox/MapTheEarth-KSP/releases/tag/v2.0.0-EAFB)
+### Download: [Vandenberg SFB v2.0.0](https://github.com/ballisticfox/MapTheEarth-KSP/releases/tag/v2.0.0-VSFB)
 
 The Vandenberg SFB tile set includes 4 different lat/long tiles and 1 air base with several launch complexes.
 

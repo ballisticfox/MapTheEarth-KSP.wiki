@@ -1,8 +1,6 @@
 ## Info for Users:
 - [[Home]]
 - Tiles
-  - [[Edwards AFB]]
-  - [[Vandenberg SFB]]
   - [Vandenberg SFB | RSS](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Vandenberg-SFB-%7C-RSS)
   - [Edward's AFB | RSS](https://github.com/ballisticfox/MapTheEarth-KSP/wiki/Edward's-AFB-%7C-RSS)
 ## Info for Developers

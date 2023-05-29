@@ -47,7 +47,7 @@ Long: -120
 Lat: N36-N34
 Long: W121-W119
 Minimum Terrain Alt: 0m
-Maximum Terrain Alt: 673m
+Maximum Terrain Alt: 2692m
 Width (E-W): 182.4km~
 Length (N-S): 222.8km~
 ```
